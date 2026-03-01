@@ -2,8 +2,12 @@ import SwiftUI
 
 struct ContentView: View {
     @EnvironmentObject private var viewModel: CleanerViewModel
-    @State private var selectedTab: AppTab = .dashboard
+    @State private var selectedTab: AppTab
     @State private var confettiTrigger = 0
+
+    init(initialTab: AppTab = .dashboard) {
+        _selectedTab = State(initialValue: initialTab)
+    }
 
     var body: some View {
         ZStack {

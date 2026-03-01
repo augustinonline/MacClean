@@ -11,6 +11,19 @@ Aurora Cleaner helps you safely clean unnecessary files on macOS:
 
 All removals are sent to **Trash** (not permanently deleted).
 
+## 1.1 Screenshots
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Duplicates
+![Duplicates](docs/screenshots/duplicates.png)
+
+### Large Files
+![Large Files](docs/screenshots/large-files.png)
+
+### Smart Clean
+![Smart Clean](docs/screenshots/smart-clean.png)
+
 ## 2. Installation
 ### Option A: From app bundle
 1. Open `Aurora Cleaner.app`.
