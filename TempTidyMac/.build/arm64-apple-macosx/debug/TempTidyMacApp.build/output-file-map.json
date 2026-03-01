@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/master.swiftdeps"
+  },
+  "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/Sources/TempTidyMacApp/CleanerEngine.swift": {
+    "dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerEngine.d",
+    "object": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerEngine.swift.o",
+    "swiftmodule": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerEngine.swiftdeps",
+    "diagnostics": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerEngine.dia"
+  },
+  "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/Sources/TempTidyMacApp/CleanerViewModel.swift": {
+    "dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerViewModel.d",
+    "object": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerViewModel.swift.o",
+    "swiftmodule": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerViewModel.swiftdeps",
+    "diagnostics": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/CleanerViewModel.dia"
+  },
+  "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/Sources/TempTidyMacApp/ContentView.swift": {
+    "dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/ContentView.d",
+    "object": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/ContentView.dia"
+  },
+  "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/Sources/TempTidyMacApp/Models.swift": {
+    "dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/Models.d",
+    "object": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/Models.swift.o",
+    "swiftmodule": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/Models.swiftdeps",
+    "diagnostics": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/Models.dia"
+  },
+  "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/Sources/TempTidyMacApp/TempTidyApp.swift": {
+    "dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/TempTidyApp.d",
+    "object": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/TempTidyApp.swift.o",
+    "swiftmodule": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/TempTidyApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/TempTidyApp.swiftdeps",
+    "diagnostics": "/Users/augustinonlinegmail.com/Documents/Playground/TempTidyMac/.build/arm64-apple-macosx/debug/TempTidyMacApp.build/TempTidyApp.dia"
+  }
+}
